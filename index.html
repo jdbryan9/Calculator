@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Add/Subtract Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="calculator" aria-labelledby="calculator-title">
+      <h1 id="calculator-title">Calculator</h1>
+
+      <output id="display" class="display" aria-live="polite">0</output>
+
+      <div class="keypad" aria-label="Calculator keypad">
+        <button type="button" data-clear>Clear</button>
+        <button type="button" data-delete>Delete</button>
+        <button type="button" data-operation="subtract">-</button>
+
+        <button type="button" data-number="7">7</button>
+        <button type="button" data-number="8">8</button>
+        <button type="button" data-number="9">9</button>
+
+        <button type="button" data-number="4">4</button>
+        <button type="button" data-number="5">5</button>
+        <button type="button" data-number="6">6</button>
+
+        <button type="button" data-number="1">1</button>
+        <button type="button" data-number="2">2</button>
+        <button type="button" data-number="3">3</button>
+
+        <button type="button" data-number="0">0</button>
+        <button type="button" data-number=".">.</button>
+        <button type="button" data-operation="add">+</button>
+
+        <button type="button" class="equals" data-equals>=</button>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
